@@ -62,6 +62,7 @@ Aliases
 
 **Business Questions Answered
 **
+
 Which category has the highest average selling price?
 Which products have the highest revenue potential?
 Which products are priced above their category average?
